@@ -4,7 +4,7 @@
 
 Built for **LandSeed** (a nonprofit) through Carleton Blueprint, Feb to Oct 2026, with
 image-generation improvements added in Nov 2026.
-My role: **backend developer**. I wrote about 87% of the commits across 130+ merged pull requests.
+My role: **backend developer**. I wrote about 88% of the commits across 130+ merged pull requests.
 
 > 🎥 **Video walkthrough:** [Watch on YouTube](https://www.youtube.com/watch?v=KVv6mC1x8lA)
 >
@@ -95,7 +95,7 @@ for grants, saving every result together with its audit trail.
 
 **Tech stack:** Next.js, TypeScript, PostgreSQL (Prisma), Redis + BullMQ, OpenAI
 (vision, image editing, web search), SerpAPI, ClamAV, Cloudflare R2, Resend, Railway.
-Tested with Jest and Playwright (154 test files across unit, integration and end-to-end).
+Tested with Jest and Playwright (170 test files across unit, integration and end-to-end).
 
 ---
 
